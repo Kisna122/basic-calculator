@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Modern Calculator</title>
+</head>
+<body>
+    <div class="particles" aria-hidden="true"></div>
+    <main class="calculator" aria-label="Calculator">
+        <div class="display" aria-live="polite">
+            <div class="previous-operand" id="previousOperand"></div>
+            <div class="current-operand" id="currentOperand">0</div>
+        </div>
+        <div class="button-grid">
+            <button class="btn btn-clear" onclick="calculator.clear()" aria-label="All clear"><span>AC</span></button>
+            <button class="btn" onclick="calculator.delete()" aria-label="Delete last digit"><span>⌫</span></button>
+            <button class="btn" onclick="calculator.appendNumber('.')"><span>.</span></button>
+            <button class="btn btn-operator" onclick="calculator.chooseOperation('÷')" aria-label="Divide"><span>÷</span></button>
+            <button class="btn" onclick="calculator.appendNumber('7')"><span>7</span></button>
+            <button class="btn" onclick="calculator.appendNumber('8')"><span>8</span></button>
+            <button class="btn" onclick="calculator.appendNumber('9')"><span>9</span></button>
+            <button class="btn btn-operator" onclick="calculator.chooseOperation('×')" aria-label="Multiply"><span>×</span></button>
+            <button class="btn" onclick="calculator.appendNumber('4')"><span>4</span></button>
+            <button class="btn" onclick="calculator.appendNumber('5')"><span>5</span></button>
+            <button class="btn" onclick="calculator.appendNumber('6')"><span>6</span></button>
+            <button class="btn btn-operator" onclick="calculator.chooseOperation('-')" aria-label="Subtract"><span>-</span></button>
+            <button class="btn" onclick="calculator.appendNumber('1')"><span>1</span></button>
+            <button class="btn" onclick="calculator.appendNumber('2')"><span>2</span></button>
+            <button class="btn" onclick="calculator.appendNumber('3')"><span>3</span></button>
+            <button class="btn btn-operator" onclick="calculator.chooseOperation('+')" aria-label="Add"><span>+</span></button>
+            <button class="btn btn-zero" onclick="calculator.appendNumber('0')"><span>0</span></button>
+            <button class="btn btn-equals" onclick="calculator.compute()" aria-label="Equals"><span>=</span></button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
