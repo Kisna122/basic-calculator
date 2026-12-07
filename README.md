@@ -2,6 +2,11 @@
 
 A responsive, browser-based calculator built with HTML, CSS and vanilla JavaScript. It combines basic arithmetic with a dark interface, animated particles and keyboard controls.
 
+
+## Screenshot guide
+
+For a visual demonstration, run the calculator and capture its initial interface and a completed calculation. Actual application screenshots are not yet included.
+
 ## Features
 
 - Addition, subtraction, multiplication and division
