@@ -3,9 +3,9 @@
 A responsive, browser-based calculator built with HTML, CSS and vanilla JavaScript. It combines basic arithmetic with a dark interface, animated particles and keyboard controls.
 
 
-## Screenshot guide
+## Screenshot
 
-For a visual demonstration, run the calculator and capture its initial interface and a completed calculation. Actual application screenshots are not yet included.
+<p align="center"><img src="screenshots/calculator.webp" width="340" alt="Modern calculator dark interface"></p>
 
 ## Features
 
@@ -47,6 +47,7 @@ basic-calculator/
 ├── index.html
 ├── style.css
 ├── script.js
+├── screenshots/
 └── README.md
 ```
 
